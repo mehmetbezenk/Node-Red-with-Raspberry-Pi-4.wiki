@@ -1,8 +1,3 @@
-I used Node-Red with Raspberry Pi 4. In this project, You can learn controlling raspberry gpio at Node-Red. You can learn creating a Telegram bot and send/receive message. You can learn to set up mail node and send mail.  You have to watch presentation movie in bottom links.
-
-Enjoy Learning ...
-
-
 Devices: 
 Debian Operating System with Node-Red , Raspberry Pi4 ,Breadboard, Dc Motor, Led, L293D Motor Driver
 
@@ -21,3 +16,6 @@ https://nodered.org/
 [Presentation Document and Video Link](https://drive.google.com/drive/folders/102OQLCX1Ta0rjKtFJkm5hBCmDixfSAra?usp=sharing)
 
 
+I used Node-Red with Raspberry Pi 4. In this project, You can learn controlling raspberry gpio at Node-Red. You can learn creating a Telegram bot and send/receive message. You can learn to set up mail node and send mail.  You have to watch presentation movie in that links.
+
+Enjoy Learning ...
