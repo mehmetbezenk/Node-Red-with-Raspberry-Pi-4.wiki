@@ -11,6 +11,5 @@ Node-Red hakkında daha fazla bilgi veren linkler:
 https://techexplorations.com/guides/esp32/node-red-esp32-project/1-introduction-to-node-red/
 https://nodered.org/
 
-Projenin sunumu ve video anlatımı içeren link:
-https://drive.google.com/drive/folders/102OQLCX1Ta0rjKtFJkm5hBCmDixfSAra?usp=sharing
+
 
