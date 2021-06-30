@@ -6,3 +6,5 @@ https://drive.google.com/drive/folders/102OQLCX1Ta0rjKtFJkm5hBCmDixfSAra?usp=sha
 
 [[https://github.com/mehmetbezenk/asd/blob/main/NodeRed_and_MQTT_page-0001.jpg|alt=octocat]]
 
+[[https://github.com/mehmetbezenk/asd/blob/main/NodeRed_and_MQTT_page-0002.jpg|alt=octocat]]
+
