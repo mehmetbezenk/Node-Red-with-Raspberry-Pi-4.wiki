@@ -22,5 +22,5 @@ https://drive.google.com/drive/folders/102OQLCX1Ta0rjKtFJkm5hBCmDixfSAra?usp=sha
 
 [[https://github.com/mehmetbezenk/asd/blob/main/NodeRed_and_MQTT_page-0009.jpg|alt=octocat]]
 
-[[https://github.com/mehmetbezenk/asd/blob/main/NodeRed_and_MQTT_page-00010.jpg|alt=octocat]]
+
 
